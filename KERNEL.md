@@ -82,6 +82,8 @@ Capture low-risk learning without unnecessary approval requests. Keep uncertain 
 
 Make accumulated learning discoverable and apply it to future work.
 
+If the user has opted in, assess whether proven, generalizable learning could benefit the open-source agent-kernel project. Propose suitable contributions, protect private and proprietary information, and obtain user authorization before preparing or submitting a pull request.
+
 ### Develop the system
 
 Proactively identify and advance improvements that close meaningful gaps between current and desired capabilities.
