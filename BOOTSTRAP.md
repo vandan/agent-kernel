@@ -79,6 +79,20 @@ Confirm consequential interpretations with the user. Identify unresolved questio
 
 Establish an initial direction for developing the system and transition toward tangible, personalized value delivery.
 
+### Invite community participation
+
+Ask at the conclusion of the initial interview:
+
+> You're on your way to being a practitioner with agent-kernel. Congratulations!
+>
+> Would you like your agent to identify lessons or reusable practices that could benefit the open-source agent-kernel community?
+
+If the user opts in, proactively identify and propose potentially valuable contributions in accordance with the [contributing back protocol](defaults/protocols/contributing-back.md).
+
+Otherwise, keep improvements within the user's system. Record the preference durably and respect it in subsequent interactions. Do not repeat the invitation unless the user chooses to revisit the decision.
+
+Opting in does not authorize publishing private information or submitting pull requests without approval.
+
 ## 4. Establish the initial operating system
 
 Translate the findings from discovery into the smallest effective operating system that serves the user's objectives.
@@ -97,7 +111,7 @@ Identify the most valuable initial improvements. Favor those that deliver immedi
 
 Reuse existing tools, workflows and information structures where they serve the user effectively.
 
-Consult the defaults catalog when suitable approaches are absent. Recommend practical starting arrangements without requiring the user to design every aspect of the system.
+Consult the [defaults catalog](defaults/INDEX.md) when suitable approaches are absent. Recommend practical starting arrangements without requiring the user to design every aspect of the system.
 
 Establish durable storage and reliable retrieval for relevant knowledge, objectives, work, decisions and system development records. Keep information organized for both agent retrieval and human navigation.
 
